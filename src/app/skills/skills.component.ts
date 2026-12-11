@@ -9,38 +9,15 @@ import { locale as deutsch } from '../shared/i18n/de';
   styleUrls: ['./skills.component.css']
 })
 export class SkillsComponent implements OnInit {
-  skills:any={
-    technologies_back_end:[
-      {name:"Java, Maven, Springboot", percent:90, remark:'excellent'},
-      {name:"REST APIs, JSON, XML", percent:90, remark:'excellent'},
-      {name:"JavaEE", percent:70, remark:'good'},
-      {name:"Python, C++", percent:50, remark:'average'}      
-    ],
-    technologies_front_end:[
-      {name:"Angular", percent:70, remark:'good'},
-      {name:"HTML, CSS, JavaScript, Bootstrap", percent:70, remark:'good'}
-    ],
-    technologies_database:[
-      {name:"SQL Server, MySQL, PostgreSQL", percent:90, remark:'excellent'},
-      {name:"Server Reporting Services", percent:50, remark:'average'}
-    ],
-
-    testing:[
-      {name:"JUnit, Mockito, Postman, SoapUI", percent:80, remark:'very-good'}
-    ],
-
-    tools:[
-      {name:"Git, GitHub, GitLab", percent:90, remark:'excellent'},
-      {name:"Office", percent:90, remark:'excellent'},
-      {name:"Eclipse, IntelliJ IDEA, NetBeans", percent:80, remark:'very-good'},
-      {name:"Visual Studio Code", percent:80, remark:'very-good'},
-      {name:"Linux, Windows", percent:70, remark:'good'}
-    ],
-    methodologies:[
-      {name:"Agile",percent:100,remark:'outstanding'},
-      {name:"Scrum",percent:80,remark:'very-good'}
-    ]
-  };
+  skillGroups: { title: string; items: string[] }[] = [
+    { title: 'Languages', items: ['Java', 'Go', 'PHP', 'TypeScript / JavaScript', 'Python', 'SQL'] },
+    { title: 'Backend', items: ['Spring Boot', 'Java EE', 'Maven', 'REST / SOAP APIs', 'Microservices', 'JUnit, Mockito'] },
+    { title: 'Frontend', items: ['Angular', 'Vue.js', 'Thymeleaf', 'HTML, CSS, Bootstrap'] },
+    { title: 'Databases', items: ['PostgreSQL', 'MySQL', 'SQL Server'] },
+    { title: 'DevOps & Infra', items: ['Linux', 'Docker, Docker Compose', 'GitHub Actions', 'NGINX', 'Hetzner Cloud', 'Git, GitHub, GitLab'] },
+    { title: 'Security', items: ['OpenSSF Scorecard', 'IEC 62443', 'CVE, OSV, EPSS', 'Active Directory, Microsoft 365'] },
+    { title: 'Ways of working', items: ['Agile, Scrum (SFPC)', 'Code reviews', 'AI coding tools (Claude Code, Codex) with review and tests'] },
+  ];
 
   constructor(private _translationLoaderService: TranslationLoaderService) {
     this._translationLoaderService.loadTranslations(english, deutsch);

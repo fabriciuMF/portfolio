@@ -77,3 +77,5 @@ a{
 h5{
   margin-top: 1rem;
 }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-tag { background: #e9eef6; color: #1F3A5F; border-radius: 14px; padding: 4px 12px; font-size: 0.92rem; }

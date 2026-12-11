@@ -1,24 +1,39 @@
 export const experiencesEn = [
     {
-        title: "Master Thesis Student",
-        company: 'Siemens AG, Munich, Germany',
-        period: "09/2022 – 09/2023",
-        //technologies: 'Java, Spring Boot, REST APIs, JSON, Angular 11, TypeScript, SQL Server.',
+        title: "Software Developer & IT Support",
+        company: 'Wohnkonkurrenz GmbH, Nürnberg, Germany',
+        period: "04/2026 – present",
+        technologies: 'PHP, MySQL, Linux, Hetzner Cloud, NGINX, Windows Server, Microsoft Exchange, Microsoft 365.',
         description: [
-            "Developing a security-maturity assessment framework for open-source software.",
-            "Partnering with Siemens AG R&D to align the model with real-world industrial needs.",
+            "Lead the migration of a legacy PHP 5.4 codebase to PHP 8.5 and move backend services to a new Linux production server (Hetzner Cloud).",
+            "Maintain and extend the PHP/MySQL applications behind the company's furnished room and apartment rentals; tuned MySQL queries and reduced page load times.",
+            "Migrated the company mail infrastructure from Microsoft Exchange Server 2016 and support Microsoft 365, Active Directory and Windows Server.",
+            "Use AI coding assistants (Claude Code, Codex) to speed up the migration, while reviewing every changed file and testing each step.",
         ],
         detailIsDisplayed: false,
-    },{
+    },
+    {
+        title: "Master Thesis Student & Working Student (R&D)",
+        company: 'Siemens AG, Germany',
+        period: "04/2025 – 03/2026",
+        technologies: 'Go, Vue.js, PostgreSQL, REST APIs, OpenSSF Scorecard, OSV, GitHub Actions, IEC 62443.',
+        description: [
+            "Designed EvalOSS, a methodology combining the OpenSSF Scorecard and the IEC 62443 industrial security standard to assess the security and maturity of open-source components, addressing upcoming EU Cyber Resilience Act requirements. Thesis grade: 1.7.",
+            "Built a working proof of concept extending the OpenSSF Scorecard project (Go backend, Vue.js frontend, PostgreSQL) with 27 metrics and external vulnerability data (CVE, OSV, EPSS).",
+            "Continued as a working student (01/2026 – 03/2026) to refine the EvalOSS software with the Siemens R&D team.",
+        ],
+        detailIsDisplayed: false,
+    },
+    {
         title: "Full Stack Developer",
         company: 'Infosys, Lima, Peru',
         period: "09/2022 – 09/2023",
-        technologies: 'Java, Spring Boot, REST APIs, JSON, Angular 11, TypeScript, SQL Server.',
+        technologies: 'Java, Spring Boot, REST APIs, JSON, Angular 11, TypeScript, SQL.',
         description: [
-            "Migrated from legacy to modern systems, increasing API performance by 30%.",
+            "Migrated legacy systems to modern ones, increasing API performance by 30%.",
             "Designed and implemented RESTful APIs, reducing response times by 20%.",
             "Developed and optimized SQL queries, improving database performance by 25%.",
-            "Conducted rigorous testing and code reviews, ensuring 99% error-free deliverables.",
+            "Ran thorough testing and code reviews, ensuring 99% error-free deliverables.",
         ],
         detailIsDisplayed: false,
     },
@@ -41,9 +56,8 @@ export const experiencesEn = [
         technologies: 'Java 8 & 11, Spring Boot, REST APIs, JSON, SQL Server, PostgreSQL.',
         description: [
             "Improved bug resolution efficiency by 25% with debugging and testing optimizations.",
-            "Developed scalable microservices architecture, improving performance by 20%.",
+            "Developed a scalable microservices architecture, improving performance by 20%.",
             "Optimized data processing, reducing system latency by 15%.",
-
         ],
         detailIsDisplayed: false,
     },
@@ -51,7 +65,7 @@ export const experiencesEn = [
         title: "Java Developer",
         company: 'Chain Service TI, Lima, Peru',
         period: "11/2018 – 03/2020",
-        technologies: ': Java 8, Spring Boot, REST APIs, JSON, XML, SQL Server, PostgreSQL.',
+        technologies: 'Java 8, Spring Boot, REST APIs, JSON, XML, SQL Server, PostgreSQL.',
         description: [
             "Designed and implemented REST and SOAP APIs, increasing system efficiency by 20%.",
             "Enhanced billing and transaction systems, reducing processing errors by 30%.",
@@ -60,4 +74,3 @@ export const experiencesEn = [
         detailIsDisplayed: false,
     },
 ];
-

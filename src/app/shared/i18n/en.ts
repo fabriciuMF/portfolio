@@ -3,7 +3,7 @@ export const locale = {
     data: {
         'about': {
             'title': 'About me',
-            'name': 'Fabriciu Mendoza, M.Sc.',
+            'name': 'Fabriciu Mendoza',
             'jobTitle': 'Software Engineer · 5+ years',
             'phone': '(+49) 176 82351102',
             'location': 'Nürnberg, Germany',
@@ -12,7 +12,7 @@ export const locale = {
             'mobility': 'Remote (Germany/EU), hybrid or onsite in Bavaria',
             'searchFor': 'Open to full-time permanent roles',
             //'years': '29 Years',
-            'graduation': "M.Sc. Computer Science (IT Security)",
+            'graduation': "M.Sc. Computer Science (IT Security), expected 02/2027",
             'myResearch': 'I am looking for a backend, full-stack or SRE/cloud role where I can build reliable, secure software with a team that cares about code quality.',
             'extraDescription': 'For me, successful software goes beyond functionality—it seamlessly integrates performance, usability, and reliability to improve the lives of those who use it.',
             'and':'and',
@@ -61,7 +61,7 @@ export const locale = {
 
             'educationThree': "Master in Computer Science",
             'educationThreeUniversity': "University of Passau, Germany",
-            'educationThreePeriod': "10/2023 – 09/2025",        
+            'educationThreePeriod': "10/2023 – 02/2027 (expected)",        
                         
             'mission':'Mission',
             'technologies':'Technologies',
